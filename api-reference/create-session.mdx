@@ -1,0 +1,46 @@
+---
+title: "Create Session"
+api: "POST /api/v1/sessions"
+description: "Creates a new temporary authorized session for an AI Agent."
+---
+
+### Headers
+
+<ParamField header="Authorization" type="string" required>
+  Bearer token using your `sk_live_...` or `sk_test_...` Secret Key.
+</ParamField>
+
+### Body
+
+<ParamField body="budget" type="number" required>
+  The maximum USD budget this agent is allowed to consume.
+</ParamField>
+
+<ParamField body="duration_minutes" type="number" required>
+  How long the session will remain active before expiring.
+</ParamField>
+
+<ParamField body="task_description" type="string" required>
+  A human-readable description of what this agent is authorized to do.
+</ParamField>
+
+### Response
+
+Returns a beautiful, object-oriented JSON response.
+
+```json
+{
+  "object": "agent_session",
+  "id": "c206996a-8540-40ac-a327-da4ab3034b79",
+  "status": "active",
+  "budget": {
+    "amount": 5.00,
+    "currency": "USD"
+  },
+  "task": {
+    "description": "Scrape the web and summarize articles."
+  },
+  "expires_at": 1778041795,
+  "created_at": 1778038194
+}
+```

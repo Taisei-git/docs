@@ -1,0 +1,34 @@
+{
+  "name": "Agent-Auth API",
+  "logo": {
+    "dark": "/logo/dark.svg",
+    "light": "/logo/light.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#d4af37",
+    "light": "#f0e2a3",
+    "dark": "#0A0A0B"
+  },
+  "topbarLinks": [
+    {
+      "name": "Support",
+      "url": "mailto:support@example.com"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Dashboard",
+    "url": "http://localhost:3000"
+  },
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": ["introduction"]
+    },
+    {
+      "group": "API Reference",
+      "pages": ["api-reference/create-session"]
+    }
+  ],
+  "openapi": "api-reference/openapi.json"
+}

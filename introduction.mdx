@@ -1,0 +1,17 @@
+---
+title: "Introduction"
+description: "Welcome to the Agent-Auth API Documentation."
+---
+
+# Agent-Auth API
+
+The Agent-Auth API provides a secure, robust, and Stripe-like Developer Experience (DX) for managing and authorizing AI Agents.
+
+## Why Agent-Auth?
+When building autonomous AI agents, giving them direct access to your internal databases or external paid APIs is dangerous. Agent-Auth acts as a proxy authorization layer:
+1. You issue a temporary **Session Token** with a strict `budget` and `duration`.
+2. Your Agent uses this Session Token to perform actions.
+3. If the Agent exceeds the budget or the time expires, Agent-Auth blocks further requests automatically.
+
+## Quick Start
+To issue your first Agent Session, head over to the [Create Session](/api-reference/create-session) endpoint documentation.
